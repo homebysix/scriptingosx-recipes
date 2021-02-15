@@ -10,8 +10,6 @@
 	<dict>
 		<key>NAME</key>
 		<string>TeXLiveUtility</string>
-		<key>SEARCH_PATTERN</key>
-		<string>(?P&lt;url&gt;http://example\.com/downloads/RecipeTemplate_MacOS/(?P&lt;version&gt;.*?)/RecipeTemplate-.*?.dmg)</string>
 	</dict>
 	<key>MinimumVersion</key>
 	<string>0.4.3</string>
